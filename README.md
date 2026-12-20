@@ -1,6 +1,6 @@
 <!-- CYBER HEADER BANNER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050814,35:111033,70:2d1058,100:00f5ff&height=210&section=header&text=GAURAV%20TAYADE&fontSize=48&fontColor=00f5ff&fontAlignY=40&desc=%2F%2F%20Agentic%20AI%20%E2%80%A2%20Workload%20Automation%20%E2%80%A2%20Cloud%20Builder&descAlignY=64&descSize=17&descColor=e2e8f0&animation=twinkling" alt="Gaurav Tayade Cyber Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050814,35:111033,70:2d1058,100:00f5ff&height=210&section=header&text=GAURAV%20TAYADE&fontSize=48&fontColor=5b21b6&fontAlignY=40&desc=%2F%2F%20Agentic%20AI%20%E2%80%A2%20Workload%20Automation%20%E2%80%A2%20Cloud%20Builder&descAlignY=64&descSize=17&descColor=e2e8f0&animation=twinkling" alt="Gaurav Tayade Cyber Banner" />
 </p>
 
 <!-- ANIMATED TERMINAL TYPING SVG -->
