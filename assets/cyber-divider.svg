@@ -1,0 +1,20 @@
+<svg width="100%" height="12" viewBox="0 0 1200 12" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cyberBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050814" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00F5FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#B026FF" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#00FF9C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F5FF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#B026FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="5" width="1200" height="2" fill="url(#cyberBase)" rx="1"/>
+  <rect x="-260" y="4" width="260" height="4" fill="url(#scanGlow)" rx="2">
+    <animate attributeName="x" from="-260" to="1200" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
